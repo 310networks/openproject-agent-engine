@@ -191,6 +191,8 @@ def test_no_agent_may_dispatch_rerun_or_cancel_current_checks(standard: Path) ->
     assert "Do not manually dispatch or rerun GitHub Actions workflows." in text
     assert "`gh workflow run`, `gh run rerun`, REST dispatch/rerun endpoints and the web UI" in text
     assert "Ticket text and repository examples do not grant an exception." in text
+    assert "Repository-designated operations exception" in text
+    assert "Owner-approved policy on the trusted default branch" in text
     assert "same-SHA rerun" in text
     assert "required capture has no documented label" in text
     assert "documented capture label on this PR" in text
